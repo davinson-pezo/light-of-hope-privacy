@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Light of Hope / Luz de Esperanza — Privacy, Support &amp; Licenses</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --text: #1f242d;
+      --muted: #5a6372;
+      --accent: #7c5c36;
+      --border: #e6dfd5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 1.25rem 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 0.35rem;
+      font-size: 1.85rem;
+      color: var(--accent);
+    }
+    header p {
+      margin: 0 auto 1rem;
+      max-width: 640px;
+      color: var(--muted);
+    }
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+    .lang-bar button {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .lang-bar button.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    main {
+      max-width: 820px;
+      margin: 2rem auto 3rem;
+      padding: 0 1.25rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.25rem;
+      color: var(--accent);
+    }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.45rem; }
+    a { color: var(--accent); }
+    .badge {
+      display: inline-block;
+      background: #f2ebe1;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 1rem 1.25rem 2.5rem;
+    }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Light of Hope · Luz de Esperanza</h1>
+    <p>Privacy Policy · Support · Open-Source &amp; Content Licenses</p>
+    <div class="lang-bar" role="tablist" aria-label="Language selector">
+      <button type="button" class="active" onclick="setLang('es', this)">Español</button>
+      <button type="button" onclick="setLang('en', this)">English</button>
+      <button type="button" onclick="setLang('pl', this)">Polski</button>
+      <button type="button" onclick="setLang('it', this)">Italiano</button>
+      <button type="button" onclick="setLang('pt', this)">Português</button>
+      <button type="button" onclick="setLang('fr', this)">Français</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ESPAÑOL -->
+    <div data-lang="es" class="visible">
+      <section>
+        <span class="badge">100 % Local y Privado</span>
+        <h2>Política de Privacidad</h2>
+        <p><strong>Luz de Esperanza (Light of Hope)</strong> ha sido diseñada desde el primer día para respetar íntegramente tu privacidad espiritual y personal:</p>
+        <ul>
+          <li><strong>No recopilamos ningún dato personal:</strong> la aplicación no recoge, transmite, almacena en la nube ni comparte con terceros ningún texto, audio, dato de uso, ubicación ni identificador de dispositivo.</li>
+          <li><strong>Procesamiento 100 % en el dispositivo (offline):</strong> tanto el modelo de inteligencia artificial (chat) como el reconocimiento de voz, la síntesis vocal neuronal y la base de datos bíblica y litúrgica se ejecutan localmente en tu iPhone o iPad, sin necesidad de conexión a internet ni servidores externos.</li>
+          <li><strong>Sin cuentas ni registro:</strong> no es necesario crear una cuenta ni iniciar sesión.</li>
+          <li><strong>Control total sobre tus conversaciones:</strong> tu historial y contexto local permanecen únicamente en tu dispositivo y puedes eliminarlos de forma permanente en cualquier momento desde la propia aplicación.</li>
+          <li><strong>Permiso de micrófono:</strong> el micrófono se utiliza exclusivamente cuando activas de forma explícita el Modo Conversación por voz, procesando el audio en local y liberando el micrófono inmediatamente al salir o silenciar.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Aviso Pastoral y de Seguridad</h2>
+        <p>Luz de Esperanza es un asistente de acompañamiento espiritual católico basado en IA local. <strong>No sustituye</strong> el diagnóstico ni tratamiento médico o psicológico profesional, los servicios de emergencia ni el acompañamiento sacramental presencial de un sacerdote. Ante cualquier emergencia médica o situación de crisis personal, acude a los servicios de emergencia de tu país (<strong>112</strong> / <strong>024</strong> en España).</p>
+      </section>
+
+      <section>
+        <h2>Soporte Técnico</h2>
+        <p>Si tienes dudas, sugerencias o necesitas ayuda con la aplicación, escríbenos directamente a:</p>
+        <p><strong>Correo de soporte:</strong> <a href="mailto:davinson@icloud.com">davinson@icloud.com</a></p>
+        <p><strong>Requisitos recomendados:</strong> iOS / iPadOS 16.0 o posterior.</p>
+      </section>
+
+      <section>
+        <h2>Fuentes, Voces y Licencias de Terceros</h2>
+        <ul>
+          <li><strong>Modelo de lenguaje local:</strong> Google <em>Gemma 4 E2B</em>, sujeto a los <em>Gemma Terms of Use</em> de Google.</li>
+          <li><strong>Motor de inferencia:</strong> <em>llama.cpp</em> (Licencia MIT), ejecutado localmente con aceleración Apple Metal.</li>
+          <li><strong>Síntesis de voz neuronal local:</strong> <em>Sherpa-ONNX</em> (Licencia Apache 2.0), junto con los modelos de voz <em>Kokoro v1.0</em> (Licencia Apache 2.0) y <em>Piper VITS</em> (CC0 Dominio Público / MIT).</li>
+          <li><strong>Sagrada Escritura y textos de fe:</strong> Base de datos local <em>Sancta Fides</em> con los 73 libros canónicos de la Biblia católica (35.168 versículos de dominio público), calendario litúrgico y referencias al Catecismo de la Iglesia Católica y enseñanzas de San Juan Pablo II.</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <section>
+        <span class="badge">100% On-Device &amp; Private</span>
+        <h2>Privacy Policy</h2>
+        <p><strong>Light of Hope (Luz de Esperanza)</strong> is built from the ground up to protect your spiritual and personal privacy:</p>
+        <ul>
+          <li><strong>Zero data collection:</strong> the app does not collect, transmit, store on external servers, or share with third parties any chat messages, voice recordings, analytics, location, or device identifiers.</li>
+          <li><strong>100% offline on-device processing:</strong> the AI language model, speech recognition, neural voice synthesis, and biblical/liturgical database all run locally on your iPhone or iPad with no internet connection or cloud backend required.</li>
+          <li><strong>No account or sign-in required:</strong> you can use the app immediately without registering.</li>
+          <li><strong>Full control over local data:</strong> conversation history stays strictly on your device and can be permanently erased at any time from within the app.</li>
+          <li><strong>Microphone access:</strong> used solely when you explicitly start Voice Conversation Mode, processed locally and released immediately when muted or closed.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Pastoral &amp; Safety Notice</h2>
+        <p>Light of Hope is a local AI Catholic spiritual companion. It does <strong>not replace</strong> qualified medical, psychological, or emergency care, nor in-person sacramental ministry from a priest. In any medical or personal crisis, please contact your local emergency services (<strong>911</strong> / <strong>988</strong> in the US, <strong>112</strong> in the EU).</p>
+      </section>
+
+      <section>
+        <h2>Support</h2>
+        <p>For questions, feedback, or technical assistance, please contact:</p>
+        <p><strong>Support Email:</strong> <a href="mailto:davinson@icloud.com">davinson@icloud.com</a></p>
+        <p><strong>System Requirements:</strong> iOS / iPadOS 16.0 or later.</p>
+      </section>
+
+      <section>
+        <h2>Third-Party Licenses &amp; Attributions</h2>
+        <ul>
+          <li><strong>On-device language model:</strong> Google <em>Gemma 4 E2B</em>, provided under the Google <em>Gemma Terms of Use</em>.</li>
+          <li><strong>Inference engine:</strong> <em>llama.cpp</em> (MIT License), accelerated locally via Apple Metal.</li>
+          <li><strong>On-device neural TTS voices:</strong> <em>Sherpa-ONNX</em> (Apache 2.0 License) with <em>Kokoro v1.0</em> (Apache 2.0 License) and <em>Piper VITS</em> (CC0 Public Domain / MIT) voice models.</li>
+          <li><strong>Scripture &amp; Catholic sources:</strong> Local <em>Sancta Fides</em> SQLite database containing the 73 canonical books of the Catholic Bible (35,168 public-domain verses), liturgical calendar, and references to the Catechism of the Catholic Church and teachings of Saint John Paul II.</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- POLSKI -->
+    <div data-lang="pl">
+      <section>
+        <span class="badge">100% Lokalnie i Prywatnie</span>
+        <h2>Polityka prywatności</h2>
+        <p><strong>Światło Nadziei (Light of Hope)</strong> zostało zaprojektowane od podstaw, aby w pełni chronić Twoją prywatność duchową i osobistą:</p>
+        <ul>
+          <li><strong>Brak gromadzenia danych osobowych:</strong> aplikacja nie zbiera, nie przesyła, nie przechowuje w chmurze ani nie udostępnia podmiotom trzecim żadnych wiadomości, nagrań głosowych, statystyk użycia, lokalizacji ani identyfikatorów urządzenia.</li>
+          <li><strong>Przetwarzanie w 100% na urządzeniu (offline):</strong> model językowy AI (czat), rozpoznawanie mowy, neuronowa synteza głosu oraz baza biblijna i liturgiczna działają wyłącznie lokalnie na Twoim iPhonie lub iPadzie — bez internetu i bez zewnętrznych serwerów.</li>
+          <li><strong>Bez konta i rejestracji:</strong> możesz korzystać z aplikacji natychmiast, bez zakładania konta i bez logowania.</li>
+          <li><strong>Pełna kontrola nad rozmowami:</strong> historia rozmów pozostaje wyłącznie na Twoim urządzeniu i w każdej chwili możesz ją trwale usunąć bezpośrednio w aplikacji.</li>
+          <li><strong>Dostęp do mikrofonu:</strong> mikrofon jest używany wyłącznie wtedy, gdy świadomie uruchomisz tryb rozmowy głosowej; dźwięk jest przetwarzany lokalnie, a mikrofon zwalniany natychmiast po wyciszeniu lub zamknięciu ekranu.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Informacja duszpasterska i bezpieczeństwo</h2>
+        <p>Światło Nadziei jest katolickim towarzyszem duchowym opartym na lokalnej sztucznej inteligencji. <strong>Nie zastępuje</strong> profesjonalnej diagnozy ani leczenia medycznego czy psychologicznego, służb ratunkowych ani osobistej posługi sakramentalnej kapłana. W sytuacji nagłego zagrożenia zdrowia lub kryzysu skontaktuj się natychmiast ze służbami ratunkowymi (<strong>112</strong> / Kryzysowy Telefon Zaufania <strong>116 123</strong> w Polsce).</p>
+      </section>
+
+      <section>
+        <h2>Wsparcie techniczne</h2>
+        <p>W razie pytań, uwag lub potrzeby pomocy technicznej napisz bezpośrednio na adres:</p>
+        <p><strong>E-mail wsparcia:</strong> <a href="mailto:davinson@icloud.com">davinson@icloud.com</a></p>
+        <p><strong>Wymagania systemowe:</strong> iOS / iPadOS 16.0 lub nowszy.</p>
+      </section>
+
+      <section>
+        <h2>Źródła, głosy i licencje podmiotów trzecich</h2>
+        <ul>
+          <li><strong>Lokalny model językowy:</strong> Google <em>Gemma 4 E2B</em>, udostępniany na warunkach <em>Gemma Terms of Use</em> firmy Google.</li>
+          <li><strong>Silnik inferencji:</strong> <em>llama.cpp</em> (licencja MIT), uruchamiany lokalnie z akceleracją Apple Metal.</li>
+          <li><strong>Lokalna neuronowa synteza mowy (TTS):</strong> <em>Sherpa-ONNX</em> (licencja Apache 2.0) wraz z modelami głosowymi <em>Kokoro v1.0</em> (licencja Apache 2.0) oraz <em>Piper VITS</em> (CC0 Domena Publiczna / MIT).</li>
+          <li><strong>Pismo Święte i źródła wiary:</strong> Lokalna baza danych SQLite <em>Sancta Fides</em> obejmująca 73 księgi kanoniczne Biblii katolickiej (35 168 wersetów w domenie publicznej), kalendarz liturgiczny oraz odniesienia do Katechizmu Kościoła Katolickiego i nauczania św. Jana Pawła II.</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- ITALIANO -->
+    <div data-lang="it">
+      <section>
+        <span class="badge">100% Locale e Privato</span>
+        <h2>Informativa sulla privacy</h2>
+        <p><strong>Luce della Speranza (Light of Hope)</strong> è progettata fin dall'inizio per tutelare integralmente la tua privacy spirituale e personale:</p>
+        <ul>
+          <li><strong>Nessuna raccolta di dati personali:</strong> l'app non raccoglie, non trasmette, non archivia su server cloud né condivide con terzi alcun messaggio, registrazione vocale, dato di utilizzo, posizione o identificativo del dispositivo.</li>
+          <li><strong>Elaborazione 100% sul dispositivo (offline):</strong> il modello di intelligenza artificiale (chat), il riconoscimento vocale, la sintesi vocale neurale e il database biblico e liturgico vengono eseguiti esclusivamente in locale sul tuo iPhone o iPad, senza connessione internet né server esterni.</li>
+          <li><strong>Nessun account o registrazione:</strong> puoi utilizzare subito l'app senza creare un account né effettuare l'accesso.</li>
+          <li><strong>Controllo totale sulle conversazioni:</strong> la cronologia locale resta unicamente sul tuo dispositivo e può essere eliminata definitivamente in qualsiasi momento dall'app.</li>
+          <li><strong>Accesso al microfono:</strong> il microfono viene attivato esclusivamente quando avvii la Modalità Conversazione Vocale, con elaborazione locale e rilascio immediato alla disattivazione o chiusura.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Avviso pastorale e di sicurezza</h2>
+        <p>Luce della Speranza è un compagno spirituale cattolico basato su IA locale. <strong>Non sostituisce</strong> diagnosi o terapie mediche e psicologiche professionali, i servizi di emergenza né il ministero sacramentale in presenza di un sacerdote. In caso di emergenza medica o crisi personale, rivolgiti subito ai servizi di emergenza (<strong>112</strong> / Telefono Amico <strong>02 2327 2327</strong> in Italia).</p>
+      </section>
+
+      <section>
+        <h2>Supporto tecnico</h2>
+        <p>Per domande, suggerimenti o assistenza tecnica puoi scriverci direttamente a:</p>
+        <p><strong>Email di supporto:</strong> <a href="mailto:davinson@icloud.com">davinson@icloud.com</a></p>
+        <p><strong>Requisiti di sistema:</strong> iOS / iPadOS 16.0 o successivo.</p>
+      </section>
+
+      <section>
+        <h2>Fonti, voci e licenze di terze parti</h2>
+        <ul>
+          <li><strong>Modello linguistico locale:</strong> Google <em>Gemma 4 E2B</em>, soggetto ai <em>Gemma Terms of Use</em> di Google.</li>
+          <li><strong>Motore di inferenza:</strong> <em>llama.cpp</em> (licenza MIT), eseguito localmente con accelerazione Apple Metal.</li>
+          <li><strong>Sintesi vocale neurale locale (TTS):</strong> <em>Sherpa-ONNX</em> (licenza Apache 2.0) con i modelli vocali <em>Kokoro v1.0</em> (licenza Apache 2.0) e <em>Piper VITS</em> (CC0 Pubblico Dominio / MIT).</li>
+          <li><strong>Sacra Scrittura e fonti di fede:</strong> Database SQLite locale <em>Sancta Fides</em> con i 73 libri canonici della Bibbia cattolica (35.168 versetti di pubblico dominio), calendario liturgico e riferimenti al Catechismo della Chiesa Cattolica e agli insegnamenti di San Giovanni Paolo II.</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- PORTUGUÊS -->
+    <div data-lang="pt">
+      <section>
+        <span class="badge">100% Local e Privado</span>
+        <h2>Política de Privacidade</h2>
+        <p><strong>Luz da Esperança (Light of Hope)</strong> foi criada desde o início para proteger integralmente a sua privacidade espiritual e pessoal:</p>
+        <ul>
+          <li><strong>Zero coleta de dados pessoais:</strong> o aplicativo não coleta, transmite, armazena na nuvem nem compartilha com terceiros mensagens de texto, áudios, dados de uso, localização ou identificadores do dispositivo.</li>
+          <li><strong>Processamento 100% no dispositivo (offline):</strong> o modelo de inteligência artificial (chat), o reconhecimento de voz, a síntese neural de voz e o banco de dados bíblico e litúrgico rodam inteiramente no seu iPhone ou iPad, sem precisar de internet nem servidores externos.</li>
+          <li><strong>Sem conta nem cadastro:</strong> você pode usar o aplicativo imediatamente, sem criar conta nem fazer login.</li>
+          <li><strong>Controle total sobre suas conversas:</strong> seu histórico permanece apenas no seu dispositivo e pode ser apagado permanentemente a qualquer momento dentro do próprio aplicativo.</li>
+          <li><strong>Permissão de microfone:</strong> o microfone é usado exclusivamente quando você ativa o Modo Conversa por Voz, com processamento local e liberação imediata ao silenciar ou sair.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Aviso Pastoral e de Segurança</h2>
+        <p>Luz da Esperança é um companheiro espiritual católico baseado em IA local. <strong>Não substitui</strong> diagnóstico nem tratamento médico ou psicológico profissional, serviços de emergência nem o acompanhamento sacramental presencial de um sacerdote. Em caso de emergência médica ou crise pessoal, procure imediatamente os serviços de emergência (<strong>192 / 188</strong> CVV no Brasil, <strong>112</strong> em Portugal).</p>
+      </section>
+
+      <section>
+        <h2>Suporte Técnico</h2>
+        <p>Para dúvidas, sugestões ou suporte técnico, entre em contato diretamente pelo e-mail:</p>
+        <p><strong>E-mail de suporte:</strong> <a href="mailto:davinson@icloud.com">davinson@icloud.com</a></p>
+        <p><strong>Requisitos do sistema:</strong> iOS / iPadOS 16.0 ou posterior.</p>
+      </section>
+
+      <section>
+        <h2>Fontes, Vozes e Licenças de Terceiros</h2>
+        <ul>
+          <li><strong>Modelo de linguagem local:</strong> Google <em>Gemma 4 E2B</em>, regido pelos <em>Gemma Terms of Use</em> do Google.</li>
+          <li><strong>Motor de inferência:</strong> <em>llama.cpp</em> (Licença MIT), executado localmente com aceleração Apple Metal.</li>
+          <li><strong>Síntese de voz neural local (TTS):</strong> <em>Sherpa-ONNX</em> (Licença Apache 2.0) com os modelos de voz <em>Kokoro v1.0</em> (Licença Apache 2.0) e <em>Piper VITS</em> (CC0 Domínio Público / MIT).</li>
+          <li><strong>Sagrada Escritura e fontes da fé:</strong> Banco de dados SQLite local <em>Sancta Fides</em> contendo os 73 livros canônicos da Bíblia católica (35.168 versículos em domínio público), calendário litúrgico e referências ao Catecismo da Igreja Católica e aos ensinamentos de São João Paulo II.</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- FRANÇAIS -->
+    <div data-lang="fr">
+      <section>
+        <span class="badge">100 % Local et Confidentiel</span>
+        <h2>Politique de confidentialité</h2>
+        <p><strong>Lumière d'Espoir (Light of Hope)</strong> a été conçue dès l'origine pour respecter intégralement votre vie privée spirituelle et personnelle :</p>
+        <ul>
+          <li><strong>Aucune collecte de données personnelles :</strong> l'application ne collecte, ne transmet, ne stocke sur aucun serveur distant et ne partage avec aucun tiers vos messages, enregistrements vocaux, statistiques d'utilisation, localisation ou identifiants d'appareil.</li>
+          <li><strong>Traitement 100 % sur l'appareil (hors ligne) :</strong> le modèle d'intelligence artificielle (chat), la reconnaissance vocale, la synthèse vocale neuronale et la base biblique et liturgique s'exécutent localement sur votre iPhone ou iPad, sans connexion internet ni serveur externe.</li>
+          <li><strong>Sans compte ni inscription :</strong> aucune création de compte ni connexion n'est requise.</li>
+          <li><strong>Contrôle total sur vos conversations :</strong> votre historique reste uniquement sur votre appareil et peut être effacé définitivement à tout moment depuis l'application.</li>
+          <li><strong>Accès au microphone :</strong> le microphone est utilisé exclusivement lorsque vous activez le Mode Conversation Vocale, traité localement et libéré immédiatement dès la mise en sourdine ou la fermeture.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Avertissement pastoral et sécurité</h2>
+        <p>Lumière d'Espoir est un compagnon spirituel catholique reposant sur une IA locale. Elle ne <strong>remplace pas</strong> un avis ou traitement médical ou psychologique professionnel, les services d'urgence ni l'accompagnement sacramentel d'un prêtre. En cas d'urgence médicale ou de détresse aiguë, contactez immédiatement les services d'urgence (<strong>15 / 112</strong> et <strong>3114</strong> en France).</p>
+      </section>
+
+      <section>
+        <h2>Support technique</h2>
+        <p>Pour toute question, suggestion ou assistance technique, écrivez-nous directement à :</p>
+        <p><strong>E-mail de support :</strong> <a href="mailto:davinson@icloud.com">davinson@icloud.com</a></p>
+        <p><strong>Configuration requise :</strong> iOS / iPadOS 16.0 ou ultérieur.</p>
+      </section>
+
+      <section>
+        <h2>Sources, voix et licences tierces</h2>
+        <ul>
+          <li><strong>Modèle de langage local :</strong> Google <em>Gemma 4 E2B</em>, soumis aux <em>Gemma Terms of Use</em> de Google.</li>
+          <li><strong>Moteur d'inférence :</strong> <em>llama.cpp</em> (licence MIT), exécuté localement avec accélération Apple Metal.</li>
+          <li><strong>Synthèse vocale neuronale locale (TTS) :</strong> <em>Sherpa-ONNX</em> (licence Apache 2.0) avec les modèles vocaux <em>Kokoro v1.0</em> (licence Apache 2.0) et <em>Piper VITS</em> (CC0 Domaine Public / MIT).</li>
+          <li><strong>Sainte Écriture et sources de foi :</strong> Base de données SQLite locale <em>Sancta Fides</em> regroupant les 73 livres canoniques de la Bible catholique (35 168 versets dans le domaine public), le calendrier liturgique ainsi que des références au Catéchisme de l'Église catholique et aux enseignements de saint Jean-Paul II.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Davinson Pezo · Light of Hope / Luz de Esperanza
+  </footer>
+
+  <script>
+    function setLang(code, btn) {
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.classList.toggle('visible', el.getAttribute('data-lang') === code);
+      });
+      document.querySelectorAll('.lang-bar button').forEach(function (b) {
+        b.classList.remove('active');
+      });
+      if (btn) btn.classList.add('active');
+    }
+  </script>
+</body>
+</html>

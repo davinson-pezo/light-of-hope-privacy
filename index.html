@@ -125,6 +125,7 @@
           <li><strong>Sin cuentas ni registro:</strong> no es necesario crear una cuenta ni iniciar sesión.</li>
           <li><strong>Control total sobre tus conversaciones:</strong> tu historial y contexto local permanecen únicamente en tu dispositivo y puedes eliminarlos de forma permanente en cualquier momento desde la propia aplicación.</li>
           <li><strong>Permiso de micrófono:</strong> el micrófono se utiliza exclusivamente cuando activas de forma explícita el Modo Conversación por voz, procesando el audio en local y liberando el micrófono inmediatamente al salir o silenciar.</li>
+          <li><strong>Fotografías y reconocimiento offline de Arte Sacro:</strong> al elegir una imagen mediante el selector privado del sistema (<em>PhotosPicker</em>), la aplicación <strong>no solicita permiso a tu fototeca completa</strong>, no lee datos GPS ni de ubicación y procesa la imagen al 100 % en el dispositivo mediante <em>Apple Vision</em>. Las fotos nunca salen de tu dispositivo.</li>
         </ul>
       </section>
 
@@ -146,6 +147,7 @@
           <li><strong>Modelo de lenguaje local:</strong> Google <em>Gemma 4 E2B</em> (Licencia Apache 2.0).</li>
           <li><strong>Motor de inferencia:</strong> Google <em>LiteRT-LM</em> (Licencia Apache 2.0), ejecutado localmente con aceleración Apple Metal.</li>
           <li><strong>Síntesis de voz neuronal local:</strong> <em>Sherpa-ONNX</em> (Licencia Apache 2.0) junto con <em>Supertonic 3</em> de <em>Supertone Inc.</em> (código bajo Licencia MIT; pesos del modelo bajo Licencia <em>OpenRAIL-M</em>, 44,1 kHz, con 3 voces seleccionables en cada uno de los 6 idiomas).</li>
+          <li><strong>Reconocimiento offline de Arte Sacro:</strong> <em>Apple Vision</em> nativo del sistema (<code>VNGenerateImageFeaturePrintRequestRevision2</code>) junto al catálogo local <em>sacred_art.sqlite</em> (124 obras clásicas de arte sacro, advocaciones marianas y santos en 6 idiomas, sin coste adicional de RAM ni conexión a internet).</li>
           <li><strong>Sagrada Escritura y textos de fe:</strong> Base de datos local <em>Sancta Fides</em> con los 73 libros canónicos de la Biblia católica (35.168 versículos de dominio público), calendario litúrgico y referencias al Catecismo de la Iglesia Católica y enseñanzas de San Juan Pablo II.</li>
         </ul>
       </section>
@@ -163,6 +165,7 @@
           <li><strong>No account or sign-in required:</strong> you can use the app immediately without registering.</li>
           <li><strong>Full control over local data:</strong> conversation history stays strictly on your device and can be permanently erased at any time from within the app.</li>
           <li><strong>Microphone access:</strong> used solely when you explicitly start Voice Conversation Mode, processed locally and released immediately when muted or closed.</li>
+          <li><strong>Photos &amp; Offline Sacred Art Recognition:</strong> when you select an image via Apple's private system <em>PhotosPicker</em>, the app <strong>never requests full Photo Library access</strong>, reads zero GPS or location metadata, and analyzes the image 100% on-device using <em>Apple Vision</em>. Your photos never leave your device.</li>
         </ul>
       </section>
 
@@ -184,6 +187,7 @@
           <li><strong>On-device language model:</strong> Google <em>Gemma 4 E2B</em> (Apache 2.0 License).</li>
           <li><strong>Inference engine:</strong> Google <em>LiteRT-LM</em> (Apache 2.0 License), accelerated locally via Apple Metal.</li>
           <li><strong>On-device neural TTS voices:</strong> <em>Sherpa-ONNX</em> (Apache 2.0 License) with <em>Supertonic 3</em> by <em>Supertone Inc.</em> (MIT License for code; <em>OpenRAIL-M</em> License for model weights, 44.1 kHz, 3 selectable voices in all 6 languages).</li>
+          <li><strong>Offline Sacred Art Recognition:</strong> Native <em>Apple Vision</em> system SDK (<code>VNGenerateImageFeaturePrintRequestRevision2</code>) paired with the embedded local catalog <em>sacred_art.sqlite</em> (124 classic Catholic paintings, Marian icons, and saints localized in 6 languages, with zero extra RAM or internet access).</li>
           <li><strong>Scripture &amp; Catholic sources:</strong> Local <em>Sancta Fides</em> SQLite database containing the 73 canonical books of the Catholic Bible (35,168 public-domain verses), liturgical calendar, and references to the Catechism of the Catholic Church and teachings of Saint John Paul II.</li>
         </ul>
       </section>
@@ -201,6 +205,7 @@
           <li><strong>Bez konta i rejestracji:</strong> możesz korzystać z aplikacji natychmiast, bez zakładania konta i bez logowania.</li>
           <li><strong>Pełna kontrola nad rozmowami:</strong> historia rozmów pozostaje wyłącznie na Twoim urządzeniu i w każdej chwili możesz ją trwale usunąć bezpośrednio w aplikacji.</li>
           <li><strong>Dostęp do mikrofonu:</strong> mikrofon jest używany wyłącznie wtedy, gdy świadomie uruchomisz tryb rozmowy głosowej; dźwięk jest przetwarzany lokalnie, a mikrofon zwalniany natychmiast po wyciszeniu lub zamknięciu ekranu.</li>
+          <li><strong>Zdjęcia i rozpoznawanie sztuki sakralnej offline:</strong> przy wyborze obrazu za pomocą prywatnego systemowego selektora <em>PhotosPicker</em> aplikacja <strong>nie prosi o dostęp do całej biblioteki zdjęć</strong>, nie odczytuje danych GPS ani lokalizacji i analizuje obraz w 100% lokalnie za pomocą <em>Apple Vision</em>. Zdjęcia nigdy nie opuszczają urządzenia.</li>
         </ul>
       </section>
 
@@ -222,6 +227,7 @@
           <li><strong>Lokalny model językowy:</strong> Google <em>Gemma 4 E2B</em> (licencja Apache 2.0).</li>
           <li><strong>Silnik inferencji:</strong> Google <em>LiteRT-LM</em> (licencja Apache 2.0), uruchamiany lokalnie z akceleracją Apple Metal.</li>
           <li><strong>Lokalna neuronowa synteza mowy (TTS):</strong> <em>Sherpa-ONNX</em> (licencja Apache 2.0) wraz z modelem <em>Supertonic 3</em> firmy <em>Supertone Inc.</em> (kod na licencji MIT; wagi modelu na licencji <em>OpenRAIL-M</em>, 44,1 kHz, 3 głosy do wyboru w każdym z 6 języków).</li>
+          <li><strong>Rozpoznawanie sztuki sakralnej offline:</strong> Natywny framework systemowy <em>Apple Vision</em> (<code>VNGenerateImageFeaturePrintRequestRevision2</code>) wraz z lokalnym katalogiem <em>sacred_art.sqlite</em> (124 klasyczne dzieła sztuki sakralnej, ikony maryjne i wizerunki świętych w 6 językach, bez dodatkowego zużycia RAM i bez internetu).</li>
           <li><strong>Pismo Święte i źródła wiary:</strong> Lokalna baza danych SQLite <em>Sancta Fides</em> obejmująca 73 księgi kanoniczne Biblii katolickiej (35 168 wersetów w domenie publicznej), kalendarz liturgiczny oraz odniesienia do Katechizmu Kościoła Katolickiego i nauczania św. Jana Pawła II.</li>
         </ul>
       </section>
@@ -239,6 +245,7 @@
           <li><strong>Nessun account o registrazione:</strong> puoi utilizzare subito l'app senza creare un account né effettuare l'accesso.</li>
           <li><strong>Controllo totale sulle conversazioni:</strong> la cronologia locale resta unicamente sul tuo dispositivo e può essere eliminata definitivamente in qualsiasi momento dall'app.</li>
           <li><strong>Accesso al microfono:</strong> il microfono viene attivato esclusivamente quando avvii la Modalità Conversazione Vocale, con elaborazione locale e rilascio immediato alla disattivazione o chiusura.</li>
+          <li><strong>Foto e riconoscimento offline di Arte Sacra:</strong> scegliendo un'immagine tramite il selettore privato di sistema <em>PhotosPicker</em>, l'app <strong>non richiede l'accesso all'intera libreria foto</strong>, non legge dati GPS o posizione ed elabora l'immagine al 100% sul dispositivo con <em>Apple Vision</em>. Le foto non lasciano mai il tuo dispositivo.</li>
         </ul>
       </section>
 
@@ -260,6 +267,7 @@
           <li><strong>Modello linguistico locale:</strong> Google <em>Gemma 4 E2B</em> (licenza Apache 2.0).</li>
           <li><strong>Motore di inferenza:</strong> Google <em>LiteRT-LM</em> (licenza Apache 2.0), eseguito localmente con accelerazione Apple Metal.</li>
           <li><strong>Sintesi vocale neurale locale (TTS):</strong> <em>Sherpa-ONNX</em> (licenza Apache 2.0) con <em>Supertonic 3</em> di <em>Supertone Inc.</em> (codice sotto licenza MIT; pesi del modello sotto licenza <em>OpenRAIL-M</em>, 44,1 kHz, 3 voci selezionabili in ciascuna delle 6 lingue).</li>
+          <li><strong>Riconoscimento offline di Arte Sacra:</strong> <em>Apple Vision</em> nativo di sistema (<code>VNGenerateImageFeaturePrintRequestRevision2</code>) con catalogo locale <em>sacred_art.sqlite</em> (124 opere classiche di arte sacra, icone mariane e santi in 6 lingue, senza RAM aggiuntiva né connessione internet).</li>
           <li><strong>Sacra Scrittura e fonti di fede:</strong> Database SQLite locale <em>Sancta Fides</em> con i 73 libri canonici della Bibbia cattolica (35.168 versetti di pubblico dominio), calendario liturgico e riferimenti al Catechismo della Chiesa Cattolica e agli insegnamenti di San Giovanni Paolo II.</li>
         </ul>
       </section>
@@ -277,6 +285,7 @@
           <li><strong>Sem conta nem cadastro:</strong> você pode usar o aplicativo imediatamente, sem criar conta nem fazer login.</li>
           <li><strong>Controle total sobre suas conversas:</strong> seu histórico permanece apenas no seu dispositivo e pode ser apagado permanentemente a qualquer momento dentro do próprio aplicativo.</li>
           <li><strong>Permissão de microfone:</strong> o microfone é usado exclusivamente quando você ativa o Modo Conversa por Voz, com processamento local e liberação imediata ao silenciar ou sair.</li>
+          <li><strong>Fotos e reconhecimento offline de Arte Sacra:</strong> ao escolher uma imagem pelo seletor privado do sistema (<em>PhotosPicker</em>), o aplicativo <strong>não solicita acesso à sua fototeca completa</strong>, não lê dados de GPS ou localização e analisa a imagem 100% no dispositivo com <em>Apple Vision</em>. Suas fotos nunca saem do dispositivo.</li>
         </ul>
       </section>
 
@@ -298,6 +307,7 @@
           <li><strong>Modelo de linguagem local:</strong> Google <em>Gemma 4 E2B</em> (Licença Apache 2.0).</li>
           <li><strong>Motor de inferência:</strong> Google <em>LiteRT-LM</em> (Licença Apache 2.0), executado localmente com aceleração Apple Metal.</li>
           <li><strong>Síntese de voz neural local (TTS):</strong> <em>Sherpa-ONNX</em> (Licença Apache 2.0) com <em>Supertonic 3</em> da <em>Supertone Inc.</em> (código sob Licença MIT; pesos do modelo sob Licença <em>OpenRAIL-M</em>, 44,1 kHz, 3 vozes selecionáveis em cada um dos 6 idiomas).</li>
+          <li><strong>Reconhecimento offline de Arte Sacra:</strong> <em>Apple Vision</em> nativo do sistema (<code>VNGenerateImageFeaturePrintRequestRevision2</code>) com o catálogo local <em>sacred_art.sqlite</em> (124 obras clássicas de arte sacra, ícones marianos e santos em 6 idiomas, sem RAM extra nem internet).</li>
           <li><strong>Sagrada Escritura e fontes da fé:</strong> Banco de dados SQLite local <em>Sancta Fides</em> contendo os 73 livros canônicos da Bíblia católica (35.168 versículos em domínio público), calendário litúrgico e referências ao Catecismo da Igreja Católica e aos ensinamentos de São João Paulo II.</li>
         </ul>
       </section>
@@ -315,6 +325,7 @@
           <li><strong>Sans compte ni inscription :</strong> aucune création de compte ni connexion n'est requise.</li>
           <li><strong>Contrôle total sur vos conversations :</strong> votre historique reste uniquement sur votre appareil et peut être effacé définitivement à tout moment depuis l'application.</li>
           <li><strong>Accès au microphone :</strong> le microphone est utilisé exclusivement lorsque vous activez le Mode Conversation Vocale, traité localement et libéré immédiatement dès la mise en sourdine ou la fermeture.</li>
+          <li><strong>Photos et reconnaissance hors ligne d'Art Sacré :</strong> lorsque vous choisissez une image via le sélecteur privé du système (<em>PhotosPicker</em>), l'application <strong>ne demande pas l'accès à l'ensemble de votre photothèque</strong>, ne lit aucune donnée GPS ni de localisation et analyse l'image à 100 % sur l'appareil avec <em>Apple Vision</em>. Vos photos ne quittent jamais votre appareil.</li>
         </ul>
       </section>
 
@@ -336,6 +347,7 @@
           <li><strong>Modèle de langage local :</strong> Google <em>Gemma 4 E2B</em> (licence Apache 2.0).</li>
           <li><strong>Moteur d'inférence :</strong> Google <em>LiteRT-LM</em> (licence Apache 2.0), exécuté localement avec accélération Apple Metal.</li>
           <li><strong>Synthèse vocale neuronale locale (TTS) :</strong> <em>Sherpa-ONNX</em> (licence Apache 2.0) avec <em>Supertonic 3</em> de <em>Supertone Inc.</em> (code sous licence MIT ; poids du modèle sous licence <em>OpenRAIL-M</em>, 44,1 kHz, 3 voix au choix dans chacune des 6 langues).</li>
+          <li><strong>Reconnaissance hors ligne d'Art Sacré :</strong> <em>Apple Vision</em> natif du système (<code>VNGenerateImageFeaturePrintRequestRevision2</code>) associé au catalogue local <em>sacred_art.sqlite</em> (124 œuvres classiques d'art sacré, icônes mariales et saints dans les 6 langues, sans RAM supplémentaire ni connexion internet).</li>
           <li><strong>Sainte Écriture et sources de foi :</strong> Base de données SQLite locale <em>Sancta Fides</em> regroupant les 73 livres canoniques de la Bible catholique (35 168 versets dans le domaine public), le calendrier liturgique ainsi que des références au Catéchisme de l'Église catholique et aux enseignements de saint Jean-Paul II.</li>
         </ul>
       </section>
